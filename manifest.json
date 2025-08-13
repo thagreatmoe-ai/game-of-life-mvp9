@@ -1,0 +1,13 @@
+{
+  "name": "GoL Modern v6.1 (Lite)",
+  "short_name": "GoL v6.1",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b0f1a",
+  "theme_color": "#7b8cff",
+  "icons": [
+    {"src":"icons/icon-180.png","sizes":"180x180","type":"image/png"},
+    {"src":"icons/icon-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"icons/icon-512.png","sizes":"512x512","type":"image/png", "purpose":"any maskable"}
+  ]
+}
